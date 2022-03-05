@@ -2,14 +2,14 @@
 Time granularity is set to hour in app and calendar so duration of 1 is 1h.
 
   
-### Input to pre-processor: 
+### Input to preprocessor: 
 - start date for calendar to calculate: 2022-03-05
 - end date for calendar to calculate: 2022-03-09
 - timezone for calendar to calculate: UTC
 - goals: {"id":"1abc", "title":"walk", "duration":"1", "repetition":"daily"}
 - relationships: {"parent":"root", "child":"1abc", "relationship":"has"}
 
-### Output for core-scheduler:
+### Output for core scheduler:
 Tasks:  
 - task_id: 1, duration_to_schedule:1, duration_schedule:0, task_status:UNSCHEDULED, goal_id:1abc
 - task_id: 2, duration_to_schedule:1, duration_schedule:0, task_status:UNSCHEDULED, goal_id:1abc
