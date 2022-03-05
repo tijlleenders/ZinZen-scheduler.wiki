@@ -9,7 +9,7 @@ Time granularity is set to hour in app and calendar so duration of 1 is 1h.
 - goals: {"id":"1abc", "title":"walk", "duration":"1", "repetition":"daily"}
 - relationships: {"parent":"root", "child":"1abc", "relationship":"has"}
 
-### Output:
+### Output for core-scheduler:
 Tasks:  
 - task_id: 1, duration_to_schedule:1, duration_schedule:0, task_status:UNSCHEDULED, goal_id:1abc
 - task_id: 2, duration_to_schedule:1, duration_schedule:0, task_status:UNSCHEDULED, goal_id:1abc
