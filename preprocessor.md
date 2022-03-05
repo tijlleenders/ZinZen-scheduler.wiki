@@ -1,5 +1,5 @@
 ## Intro  
-The pre-processor formats the input so the core-processor can focus on scheduling.
+The preprocessor formats the input so the core-processor can focus on scheduling.
 It takes the goal-tree defined in the UI and turns it into a flat list of tasks with 0-* corresponding time-constrained slots.  
 
 There are two steps:
