@@ -1,0 +1,30 @@
+## Intro  
+The pre-processor formats the input so the core-processor can focus on scheduling.
+It takes the goal-tree defined in the UI and turns it into a flat list of tasks with 0-* corresponding time-constrained slots.  
+
+There are two steps:
+- Repetition: Splitting a goal into multiple tasks if it includes a repetition
+- Filler: Add filler tasks when a goal's sub-goals don't 'fill up' the goal duration
+
+## Inputs
+- start date of calendar to calculate
+- finish date of calendar to calculate
+- timezone for the calendar to calculate
+- all goals in goal repository
+- all relationships in relationship repository
+
+## Outputs
+- Vector of Rust structs of type Task.
+- Vector of Rust structs of type Slot
+
+Each Task has the following properties:  
+- task_id: usize
+- duration_to_schedule: usize
+- duration_scheduled: usize
+- task_status: TaskStatus (enum UNSCHEDULED, SCHEDULED, IMPOSSIBLE, WAITING)
+- goal_id: String
+
+Each Slot has the following properties:  
+- task_id: usize
+- begin: usize
+- end: usize
