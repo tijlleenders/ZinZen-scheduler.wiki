@@ -2,8 +2,8 @@ The ZinZen-scheduler repo is the backend for [the ZinZen app](https://github.com
 It is written in Rust and compiled to webassembly so it can be run in the user's browser as an EcmaScript module.
 
 The scheduler is made up of two parts:
-- [pre-processor](https://github.com/tijlleenders/ZinZen-scheduler/wiki/pre-processor)
-- core scheduler
+- [Preprocessor](https://github.com/tijlleenders/ZinZen-scheduler/wiki/preprocessor)
+- [Core scheduler](https://github.com/tijlleenders/ZinZen-scheduler/wiki/Core-scheduler)
 
 It is stateless.
 Every time it is called it calculates a *new* calender purely based on the input from the app.
