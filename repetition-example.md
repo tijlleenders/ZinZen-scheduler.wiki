@@ -1,5 +1,7 @@
-## Example of splitting a goal for repetition:  
-Time granularity is set to hour in app and calendar so duration of 1 is 1h.  
+### Assumptions:  
+Time granularity is set to hour in app and calendar so duration of 1 is 1h.
+
+  
 ### Input to pre-processor: 
 - start date for calendar to calculate: 2022-03-05
 - end date for calendar to calculate: 2022-03-09
