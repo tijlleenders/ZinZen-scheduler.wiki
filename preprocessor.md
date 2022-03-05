@@ -3,7 +3,7 @@ The preprocessor formats the input so the core-processor can focus on scheduling
 It takes the goal-tree defined in the UI and turns it into a flat list of tasks with 0-* corresponding time-constrained slots.  
 
 There are two steps:
-- Repetition: Splitting a goal into multiple tasks if it includes a repetition
+- [Repetition](https://github.com/tijlleenders/ZinZen-scheduler/wiki/repetition-example): Splitting a goal into multiple tasks if it includes a repetition
 - Filler: Add filler tasks when a goal's sub-goals don't 'fill up' the goal duration
 
 ## Inputs
