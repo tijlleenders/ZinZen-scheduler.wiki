@@ -6,4 +6,4 @@ The scheduler is made up of two parts:
 - [Core scheduler](https://github.com/tijlleenders/ZinZen-scheduler/wiki/Core-scheduler)
 
 It is stateless.
-Every time it is called it calculates a *new* calender purely based on the input from the app.
+This means any mutatuion results in a new `Calender`, the older calender is pushed unto a stack. This allows for Undo/Redo functionality, snapshots and program state serialization.
