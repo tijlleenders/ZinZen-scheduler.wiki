@@ -11,7 +11,19 @@ There are two steps:
 - finish date of calendar to calculate
 - timezone for the calendar to calculate
 - all goals in goal repository
+  Each goal is a Javascript/Typescript object with the following fields
+  - id: string / goalId
+  - title: string / title
+  - duration: int / duration
+  - repetition: string / repetition
+  - start: datetime ISO 8601 / start
+  - finish: datetime ISO 8601 / finish
+  - at: int / at
 - all relationships in relationship repository
+  Each relationship is a Javascript/Typescript object with the following fields:
+  - parent: string / goalId
+  - child: string / goalId
+  - type: string / relationshipType
 
 ## Outputs
 - Vector of Rust structs of type Task.
