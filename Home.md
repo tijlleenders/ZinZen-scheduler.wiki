@@ -3,7 +3,7 @@ It is written in Rust and compiled to webassembly so it can be run in the user's
 
 The scheduler is made up of two parts:
 - [Preprocessor](https://github.com/tijlleenders/ZinZen-scheduler/wiki/preprocessor)
-- [Core scheduler](https://github.com/tijlleenders/ZinZen-scheduler/wiki/Core-scheduler)
+- [Core](https://github.com/tijlleenders/ZinZen-scheduler/wiki/Core-scheduler)
 
 It is stateless.
 This means any mutatuion results in a new `Calender`, the older calender is pushed unto a stack. This allows for Undo/Redo functionality, snapshots and program state serialization.
