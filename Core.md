@@ -1,5 +1,6 @@
 ## Intro  
-The core-scheduler focusses on scheduling.  
+The core-scheduler focusses on scheduling. 
+It is referred to as 'core' to avoid confusion with the scheduler (which is pre-processor + core).   
 It takes a flat list of tasks with 0-* corresponding time-constrained slots.  
 For each tasks it decides which of the possible positions within the corresponding slots is best.  
 The scheduler optimizes for the minimum amount of IMPOSSIBLE tasks.
