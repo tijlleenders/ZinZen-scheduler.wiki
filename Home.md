@@ -6,4 +6,5 @@ The scheduler is made up of two parts:
 - [Core](https://github.com/tijlleenders/ZinZen-scheduler/wiki/Core-scheduler)
 
 It is stateless.
-This means any mutatuion results in a new `Calender`, the older calender is pushed unto a stack. This allows for Undo/Redo functionality, snapshots and program state serialization.
+This means any mutation results in a new `Calender`, which will replace/delete the previous Calender.  
+Undo/redo might someday be implemented at the level of editing goals... but that's far away at the moment.
