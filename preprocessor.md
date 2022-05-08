@@ -5,6 +5,11 @@ It takes the goal-tree defined in the UI and turns it into a flat list of tasks 
 There are two steps:
 - [Repetition](https://github.com/tijlleenders/ZinZen-scheduler/wiki/repetition-example): Splitting a goal into multiple tasks if it includes a repetition
 - [Filler](https://github.com/tijlleenders/ZinZen-scheduler/wiki/filler-example): Add filler tasks when a goal's sub-goals don't 'fill up' the goal duration
+  
+## Assumptions  
+We need to make a few assumptions to simplify implementation. These will be gradually removed.  
+- All durations are in hours. No need for a unit specifier.  
+- The only repetition is "daily"  
 
 ## Inputs
 - start date of calendar to calculate
