@@ -21,9 +21,9 @@ We need to make a few assumptions to simplify implementation. These will be grad
   - title: string / title
   - duration: int / duration
   - repetition: string / repetition (optional)
-  - start: datetime ISO 8601 / start
-  - finish: datetime ISO 8601 / finish
-  - at: int / at (optional)
+  - start: datetime ISO 8601 / start (optional; will default to start of today)
+  - deadline: datetime ISO 8601 / deadline (optional; will default to end of calendar)
+  - preferred_time: time / preferredTime (optional)
 - all relationships in relationship repository
   Each relationship is a Javascript/Typescript object with the following fields:
   - parent: string / goalId
