@@ -89,7 +89,7 @@ The expected result after the preprocessor, and before the core processing would
 ];
 ```
 I would consider adding flexibility as an Option to the Task struct, as it is used heavily.
-The flexibility would be 3, 1 and 8 respectively.
+The flexibility would be 3, 1 and 8 respectively. But the flexibility will only be calculated by the Core. In the preprocessor output the flexibility would be hardcoded to None to signal it still needs to be calculated.
 
 This is a relatively simple case.
 A Goal can have zero, one or many Tasks.
