@@ -45,3 +45,28 @@ Each Slot has the following properties:
 - task_id: usize
 - begin: usize
 - end: usize
+
+## Test cases for the preprocessor
+
+### Simple test case three goals
+
+The expected result after the preprocessor, and before the core processing would be this:
+
+```
+ tasks: Vec<Task> = vec![
+  Task { id: 1, goal_id: 1, duration_to_schedule: 1, duration_scheduled: 0, task_status: TaskStatus::Unscheduled },
+  Task { id: 2, goal_id: 2, duration_to_schedule: 1, duration_scheduled: 0, task_status: TaskStatus::Unscheduled },
+  Task { id: 3, goal_id: 3, duration_to_schedule: 1, duration_scheduled: 0, task_status: TaskStatus::Unscheduled },
+];
+ slots: Vec<Slot> = vec![
+  Slot { task_id: 1, begin: 10, end: 13 },
+  Slot { task_id: 2, begin: 10, end: 11 },
+  Slot { task_id: 3, begin: 10, end: 18 },
+];
+```
+I would consider adding flexibility as an Option to the Task struct, as it is used heavily.
+The flexibility would be 3, 1 and 8 respectively.
+
+This is a relatively simple case.
+A Goal can have zero, one or many Tasks.
+A Task can have zero, one or many Slots.
