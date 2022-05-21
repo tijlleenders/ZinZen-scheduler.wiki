@@ -108,4 +108,4 @@ Now all Tasks are scheduled.
 
 Task 2 with TaskStatus::Scheduled and one Slot from 10-11  
 Task 3 with TaskStatus::Scheduled and one Slot from 13-14  
-Task 1 with TaskStatus::Scheduled and one Slot from 11-13  
+Task 1 with TaskStatus::Scheduled and one Slot from 11-12  
