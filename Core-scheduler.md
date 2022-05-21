@@ -16,9 +16,9 @@ I would consider adding flexibility as an Option to the Task struct, as it is us
 **Expected result:**  
 
 Summary version:  
-Goal 1 => One task from 11-12  
-Goal 2 => One task from 10-11   
-Goal 3 => One task from 13-14  
+Goal 1 => One Task with one Slot from 11-12  
+Goal 2 => One Task with one Slot from 10-11   
+Goal 3 => One Task with one Slot from 13-14  
 
 Detailed version:  
 ```
