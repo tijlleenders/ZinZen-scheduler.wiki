@@ -57,21 +57,21 @@ Each Slot has the following properties:
   title : "shopping",  
   duration: 1,
   start: >>date<< 10:00 (ISO 8601),  
-  finish: >>date<< 13:00 (ISO 8601)
+  deadline: >>date<< 13:00 (ISO 8601)
 },   
 {
   goalId: 2,  
   title: "dentist",  
   duration: 1,  
   start: >>date<< 10:00 (ISO 8601),
-  finish: >> date<< 11:00 (ISO 8601)  
+  deadline: >> date<< 11:00 (ISO 8601)  
 },
 {  
   goalId: 3,
   title : "exercise",  
   duration: 1,
   start: >>date<< 10:00 (ISO 8601),  
-  finish: >>date<< 18:00 (ISO 8601)
+  deadline: >>date<< 18:00 (ISO 8601)
 }  
 ```
 The expected result after the preprocessor, and before the core processing would be this:
