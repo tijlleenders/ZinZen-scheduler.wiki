@@ -11,7 +11,7 @@ The scheduler optimizes for the minimum amount of IMPOSSIBLE tasks.
 
 
 ### Concepts:  
-Freedom (position): the number of ways the duration of a task can be mapped *as one piece* onto the slots defined by the constraints.  
+Flexibility/freedom (position): the number of ways the duration of a task can be mapped *as one piece* onto the slots defined by the constraints.  
 A task "walk 1h today" has a freedom of 24, with 24 freedom positions.  
 A task "walk 6h today" has a freedom of 24-6+1 = 19, with 19 freedom positions.
 
