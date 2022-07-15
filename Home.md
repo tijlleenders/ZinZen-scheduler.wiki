@@ -1,4 +1,4 @@
-The ZinZen-scheduler repo is the backend for [the ZinZen app](https://github.com/tijlleenders/ZinZen).  
+The ZinZen-scheduler repo is the backend for [the ZinZen&reg app](https://github.com/tijlleenders/ZinZen).  
 It is written in Rust and compiled to webassembly so it can be run in the user's browser as an EcmaScript module.
 
 The scheduler is made up of two parts:
