@@ -1,19 +1,19 @@
 ## Intro  
-The core-scheduler focusses on scheduling. 
-It is referred to as 'core' to avoid confusion with the scheduler (which is pre-processor + core).   
+The task_placer focusses on scheduling. 
+  
 It takes a flat list of tasks with 0-* corresponding time-constrained slots.  
 For each tasks it decides which of the possible positions within the corresponding slots is best.  
-The scheduler optimizes for the minimum amount of IMPOSSIBLE tasks.
+The task_placer optimizes for the minimum amount of IMPOSSIBLE tasks.
 
 ### Assumptions:
-- Tasks are scheduled as one contiguous block; an 8h task can't be split into 2h today and 6h tomorrow.
+- Tasks are placed (scheduled) as one contiguous block; an 8h task can't be split into 2h today and 6h tomorrow.
 - Tasks don't have dependencies on each other - so the WAITING status is not *yet* used.
 
 
 ### Concepts:  
-Flexibility/freedom (position): the number of ways the duration of a task can be mapped *as one piece* onto the slots defined by the constraints.  
-A task "walk 1h today" has a freedom of 24, with 24 freedom positions.  
-A task "walk 6h today" has a freedom of 24-6+1 = 19, with 19 freedom positions.
+Flexibility: the number of ways the total duration of a task can be placed *as one piece* onto the slots available/defined by the constraints for that task (taken care of by the task_generator).  
+For a goal "walk 1h today" the task_generator will create a timeline of 24h, so the task initially has a flexibility of 24 positions.  
+A goal "walk 6h today" has a flexibility of 24-6+1 = 19, so 19 positions.
 
 
 Steps:  
