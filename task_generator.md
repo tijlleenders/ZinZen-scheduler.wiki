@@ -1,5 +1,5 @@
 ## Intro  
-The preprocessor formats the input so the core-processor can focus on scheduling.
+The task_generator formats the input so the task_placer can focus on scheduling.
 It takes the goal-tree defined in the UI and turns it into a flat list of tasks with 0-* corresponding time-constrained slots.  
 
 There are two steps:
@@ -46,7 +46,7 @@ Each Slot has the following properties:
 - begin: usize
 - end: usize
 
-## Test cases for the preprocessor
+## Test cases for the task_generator
 
 ### Simple test case three goals
 \>>date<< is the current date of the day the test is run.  
@@ -74,7 +74,7 @@ Each Slot has the following properties:
   deadline: >>date<< 18:00 (ISO 8601)
 }  
 ```
-The expected result after the preprocessor, and before the core processing would be this:
+The expected result after the task_generator, and before the task_placer would be this:
 
 ```
  tasks: Vec<Task> = vec![
@@ -89,7 +89,7 @@ The expected result after the preprocessor, and before the core processing would
 ];
 ```
 I would consider adding flexibility as an Option to the Task struct, as it is used heavily.
-The flexibility would be 3, 1 and 8 respectively. But the flexibility will only be calculated by the Core. In the preprocessor output the flexibility would be hardcoded to None to signal it still needs to be calculated.
+The flexibility would be 3, 1 and 8 respectively. But the flexibility will only be calculated by the task_placer. In the task_generator output the flexibility would be hardcoded to None to signal it still needs to be calculated.
 
 This is a relatively simple case.
 A Goal can have zero, one or many Tasks.
