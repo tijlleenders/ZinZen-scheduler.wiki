@@ -2,7 +2,7 @@
 
 Schema for the frontend:  
 TODO Jacob 
-
+```
 id: number;
   title: string;
   duration: number | null;
@@ -18,3 +18,4 @@ id: number;
   goalColor: string;
   language: string;
   link: string | null;
+```
