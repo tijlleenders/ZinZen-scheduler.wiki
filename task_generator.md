@@ -12,23 +12,23 @@ We need to make a few assumptions to simplify implementation. These will be grad
 - The only repetition is "daily"  
 
 ## Inputs
-- start date of calendar to calculate
-- finish date of calendar to calculate
-- timezone for the calendar to calculate
-- all goals in goal repository
-  Each goal is a Javascript/Typescript object with the following fields
-  - id: string / goalId
-  - title: string / title
-  - duration: int / duration
-  - repetition: string / repetition (optional)
-  - start: datetime ISO 8601 / start (optional; will default to start of today)
-  - deadline: datetime ISO 8601 / deadline (optional; will default to end of calendar)
-  - preferred_time: time / preferredTime (optional)
-- all relationships in relationship repository
-  Each relationship is a Javascript/Typescript object with the following fields:
-  - parent: string / goalId
-  - child: string / goalId
-  - type: string / relationshipType
+```
+  id: number;
+  title: string;
+  duration: number | null;
+  sublist: number[];
+  repeat: "Once" | "Daily" | "Weekly" | "Mondays" | "Tuesdays"| "Wednesdays"| "Thursdays" | "Fridays" | "Saturdays" | "Sundays" | null;
+  start: Date | null;
+  due: Date | null;
+  startTime: number | null;
+  endTime: number | null;
+  createdAt: Date;
+  status: 0 | 1; // 0 = active, 1 = archived
+  parentGoalId: number | -1; // -1 = no parent
+  goalColor: string;
+  language: string;
+  link: string | null;
+```
 
 ## Outputs
 - Vector of Rust structs of type Task.
