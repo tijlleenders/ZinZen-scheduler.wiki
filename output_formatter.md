@@ -28,7 +28,7 @@ The task_scheduler receives an array of objects with the following fields
 ```
   taskid: number,
   goalId: number
-  title: string;
+  title: string,
   duration: number,
   repeat: "Daily" | "Weekly" | "Mondays" | "Tuesdays"| "Wednesdays"| "Thursdays" | "Fridays" | "Saturdays" | "Sundays" | null,
   start: Date,
